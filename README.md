@@ -150,3 +150,8 @@ Mais do que concluir um desafio, quero aproveitar essa experiência para entende
 Acredito que praticar, testar e aprender com os erros é uma das melhores maneiras de evoluir na tecnologia.
 
 Este README será atualizado conforme eu avançar nas atividades e aprender novos recursos.
+
+## 📚 Dica de Git
+
+O comando git status permite verificar quais arquivos
+foram modificados antes de realizar um commit.
