@@ -1,38 +1,152 @@
-<center><h1>Git & GitHub - Explorando Colaboração e Markdown </h1></center>
+# 🧩 GitHub na Prática — Markdown & Colaboração
 
-#### >> DESAFIO DE PROJETO <<
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-Versionamento-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Colaboração-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Markdown-Documentação-000000?style=for-the-badge&logo=markdown&logoColor=white" />
+</p>
 
-Olá, visitante 👽! Sejam bem-vindos(as)! Espero que a sua jornada até aqui tenha sido repleta de grandes aprendizados. Agora, para testarmos tudo o que aprendemos sobre o Git e GitHub, seus processos de colaboração e a incrível linguagem Markdown 💞, proponho a vocês um super desafio. Vamos então entender o que teremos que fazer?
+## 📌 Sobre o projeto
 
-**Objetivos:**
+Este repositório foi criado para colocar em prática meus conhecimentos sobre Git, GitHub e Markdown.
 
-1. **Criar sua conta no Github:**
-   - Essencial para alcançarmos nossos objetivos.
+A ideia é aprender fazendo: explorar os recursos da plataforma, entender como funciona o controle de versões e conhecer melhor o processo de colaboração em projetos.
 
-2. **Criar um Repositório:**
-   - Crie um novo repositório no GitHub, nomeando-o como "desafio-github-markdown" ou outro nome.
-   - Adicione o seu README.md ao criar o repositório.
-   - Utilize o Github.dev para editar seu projeto diretamente com o editor web do Github.
-   - Lembre-se: o repositório deve ser público.
+Durante o desafio, vou realizar atividades práticas, testar ferramentas e registrar o que estou aprendendo ao longo do caminho.
 
-3. **Colaboração:**
-   - Adicione um colaborador ao seu repositório (pode ser um colega de curso ou você mesmo com uma conta diferente).
-   - Ambos devem fazer um clone do repositório em suas máquinas locais.
-   - Realizem alterações, Commits, abra issues e pull requests.
+## 🎯 O que pretendo aprender
 
-4. **Formatação com Markdown:**
-   - Edite o arquivo "README.md" em seu repositório.
-   - Utilize a linguagem Markdown para formatar informações sobre o desafio, instruções e uma breve descrição do seu projeto.
+- Utilizar os principais recursos do Markdown.
+- Entender melhor como funciona o Git e o GitHub.
+- Aprender a organizar e acompanhar as alterações de um projeto.
+- Trabalhar com branches e merges.
+- Criar e acompanhar Issues e Pull Requests.
+- Conhecer melhor o fluxo de colaboração entre desenvolvedores.
+- Melhorar minha organização e documentação de projetos.
 
-<div align="center"><h2> Ao Infinito e Além: 🚀</h2></div>
+## 🛠️ Ferramentas utilizadas
 
-<div align="center"><img src="https://i.pinimg.com/originals/6b/7e/d3/6b7ed39c3751c92df2d3ece16a329925.gif") /></div>
+| Ferramenta | Como será utilizada                              |
+| ---------- | ------------------------------------------------ |
+| Git        | Controlar as versões do projeto.                 |
+| GitHub     | Armazenar o projeto e acompanhar as alterações.  |
+| GitHub.dev | Editar arquivos diretamente pelo navegador.      |
+| Markdown   | Organizar e formatar a documentação.             |
+| VS Code    | Editar arquivos durante o desenvolvimento local. |
 
+## 📚 Atividades do desafio
 
-Como desafio extra, sugiro que vocês se autentiquem utilizando algum método de segurança oferecido pelo Github, afinal, segurança é fundamental 🔒.
+### 1. Git e GitHub
 
-Crie branches para o seu projeto e realizem merge das alterações. Treinem os comandos do Git, afinal, eles fazem parte do dia a dia de um desenvolvedor(a) colaborativo 😉.
+- [x] Fazer um Fork do repositório original.
+- [x] Criar uma branch para trabalhar nas alterações.
+- [x] Clonar o repositório para o computador.
+- [x] Realizar commits para registrar as alterações.
+- [x] Enviar as alterações para o GitHub com push.
+- [x] Trabalhar com merge entre branches.
 
-Ahhh e quero ver o README do Perfil bem legal ein?! 😎
+### 2. Praticando Markdown
 
-Então... bons estudos!!
+- [x] Criar títulos e subtítulos.
+- [x] Utilizar negrito e itálico.
+- [x] Criar listas ordenadas e não ordenadas.
+- [x] Inserir links e imagens.
+- [x] Construir tabelas.
+- [x] Utilizar blocos de código.
+- [x] Trabalhar com citações e separadores.
+
+### 3. Colaboração no GitHub
+
+- [x] Adicionar colaboradores ao repositório.
+- [x] Criar Issues para organizar tarefas.
+- [x] Desenvolver alterações em branches.
+- [x] Criar Pull Requests.
+- [x] Revisar alterações realizadas.
+- [x] Realizar merge de um Pull Request.
+
+## 💻 Comandos Git para o dia a dia
+
+Durante o desafio, vou trabalhar com alguns comandos importantes para entender melhor como funciona o Git.
+
+**Clonar um repositório:**
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+**Verificar as alterações:**
+
+```bash
+git status
+```
+
+**Adicionar arquivos para o próximo commit:**
+
+```bash
+git add .
+```
+
+**Registrar uma alteração:**
+
+```bash
+git commit -m "Descrição da alteração"
+```
+
+**Enviar alterações para o GitHub:**
+
+```bash
+git push
+```
+
+**Atualizar o projeto local:**
+
+```bash
+git pull
+```
+
+## 🌳 Como funciona o fluxo de trabalho
+
+Uma das práticas importantes é utilizar branches para desenvolver alterações sem mexer diretamente na versão principal do projeto.
+
+Veja um exemplo simplificado:
+
+```text
+main
+  |
+  └── docs/readme-desafio
+           |
+           ├── Alteração da documentação
+           ├── Registro dos commits
+           └── Pull Request
+                    |
+                    └── Merge na main
+```
+
+## 📊 Acompanhamento do desafio
+
+| Atividade                | Situação        |
+| ------------------------ | --------------- |
+| Fork do repositório      | ✅ Concluído     |
+| Criação da branch        | ✅ Concluído     |
+| Edição pelo GitHub.dev   | ✅ Concluído |
+| Documentação em Markdown | ✅ Concluído |
+| Práticas com Git         | ✅ Concluído     |
+| Colaboração no GitHub    | ✅ Concluído      |
+| Revisão final do projeto | ✅ Concluído      |
+
+## 🔗 Materiais que podem ajudar
+
+Separei alguns links que podem ser úteis durante o desenvolvimento:
+
+- [Documentação oficial do Git](https://git-scm.com/doc)
+- [Documentação do GitHub](https://docs.github.com/pt)
+- [Guia de Markdown do GitHub](https://docs.github.com/pt/get-started/writing-on-github)
+- [Editor GitHub.dev](https://github.dev/)
+
+## 💡 O que estou aprendendo
+
+Mais do que concluir um desafio, quero aproveitar essa experiência para entender melhor as ferramentas que fazem parte da rotina de desenvolvimento.
+
+Acredito que praticar, testar e aprender com os erros é uma das melhores maneiras de evoluir na tecnologia.
+
+Este README será atualizado conforme eu avançar nas atividades e aprender novos recursos.
